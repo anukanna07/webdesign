@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <title>CSS Assignment</title>
+    <link rel="stylesheet" href="assignment.css">
+</head><style>
+    body{
+        background: #bdc646;
+    }
+    h1{
+        color:#9b79b8;
+    }
+    h2{
+        color:yellow;
+    }
+    li{
+        color: #0518c4;
+    }
+    p{
+        background:white;
+    }
+    input{
+        border: 5px red solid;
+    }
+    .hello{
+        background: blue;
+        color:white;
+    }#special{
+        border: 10px orange solid;
+    }
+    input[type="text"]{
+        background: green;
+    }
+    input:checked{
+        margin-left: 50px;
+    }label{
+        text-transform: uppercase;
+    }
+    #special::first-letter{
+        color:green;
+        font-size: 100px;
+    }
+    h1:hover{
+        color: white;
+        border: 10px red solid;
+    }a.visited{
+        color:yellow;
+    }
+</style>
+
+<body>
+
+    <h1>This is h1 Data</h1>
+
+    <h2>This is h2 tag</h2>
+    <h2>This is h2 tag</h2>
+    <h2>This is h2 tag</h2>
+
+    <h3>The important Brands are:</h3>
+
+    <ul>
+        <li>King Fisher</li>
+        <li>Royal Challenge</li>
+        <li>Foster</li>
+    </ul>
+
+    <p class="hello">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+        irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+        deserunt mollit anim id est laborum.
+    </p>
+
+    <p id="special">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+        irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+        deserunt mollit anim id est laborum.
+    </p>
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="username" value="">
+    <br><br>
+
+    <label for="pwd">Password</label>
+    <input type="password" id="pwd" name="password" value="">
+    <br><br>
+
+    <a href="http://www.gmail.com">Gmail</a><br>
+    <a href="http://www.youtube.com">Youtube</a><br>
+    <a href="http://www.facebook.com">Facebook</a><br><br>
+
+    <h3>Select Your Favourite Heroine:</h3>
+
+    <ul>
+        <li>Sunny:
+            <input type="checkbox" name="" value="" checked>
+        </li>
+        <li>Mallika:
+            <input type="checkbox" name="" value="" checked>
+        </li>
+        <li>Veena Malik:
+            <input type="checkbox" name="" value="">
+        </li>
+    </ul>
+
+</body>
+</html>

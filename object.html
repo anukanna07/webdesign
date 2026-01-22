@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script> 
+let today = new Date();
+let nextFriday = new Date(today);
+while (nextFriday.getDay() !== 5) { // 5 = Friday
+  nextFriday.setDate(nextFriday.getDate() + 1);
+}
+document.write("Next Friday is:", nextFriday.toDateString());
+
+</script>
+</body>
+</html>

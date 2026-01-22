@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Units & Measurements</title>
+  <style>
+    /* Root font size */
+    html {
+      font-size: 16px;  /* 1rem = 16px */
+    }
+    .px-example {
+      font-size: 20px; /* fixed size */
+      background: lightblue;
+    }
+    .em-example {
+      font-size: 2em;  /* 2 × parent font-size */
+      background: lightgreen;
+    }
+    .rem-example {
+      font-size: 2rem; /* 2 × root (16px) = 32px */
+      background: lightpink;
+    }
+    .percent-example {
+      width: 50%;  /* half of parent width */
+      background: lightsteelblue;
+    }
+    .vw-vh-example {
+      width: 50vw;  /* 50% of screen width */
+      height: 20vh; /* 20% of screen height */
+      background: orange;
+    }
+    .minmax-example {
+      width: 80%;
+      min-width: 200px;
+      max-width: 600px;
+      height: 100px;
+      background: violet;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Units & Measurements</h2>
+  <p class="px-example">This text uses 20px font-size (absolute).</p>
+  <div style="font-size: 10px;">
+    <p class="em-example">This text is 2em = 20px (relative to parent).</p>
+  </div>
+  <p class="rem-example">This text is 2rem = 32px (relative to root).</p>
+  <div class="percent-example">This box is 50% width of parent.</div>
+  <div class="vw-vh-example">This box is 50vw × 20vh (relative to screen).</div>
+  <div class="minmax-example">This box has min-width 200px, max-width 600px.</div>
+</body>
+</html>

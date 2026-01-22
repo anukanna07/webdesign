@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD with Search & Filter</title>
+</head>
+<body>
+
+<h2>JSON CRUD with Search & Filter</h2>
+
+<!-- Input Form -->
+ID: <input type="number" id="id"><br><br>
+Name: <input type="text" id="name"><br><br>
+Course: <input type="text" id="course"><br><br>
+
+<button onclick="createStudent()">Create</button>
+<button onclick="updateStudent()">Update</button>
+<button onclick="deleteStudent()">Delete</button>
+
+<hr>
+
+<!-- Search & Filter -->
+Search Name: <input type="text" id="search" onkeyup="searchStudents()"><br><br>
+
+Filter by Course: 
+<select id="filterCourse" onchange="filterStudents()">
+    <option value="">All</option>
+    <option value="Java">Java</option>
+    <option value="Python">Python</option>
+    <option value="JavaScript">JavaScript</option>
+</select>
+
+<hr>
+
+<!-- Output -->
+<h3>Student Records</h3>
+<div id="output"></div>
+
+<script>
+// ------------------ JSON DATA ------------------
+let students = [
+    { id: 1, name: "Akila", course: "Java" },
+    { id: 2, name: "Karthikeyan", course: "Python" },
+    { id: 3, name: "Ravi", course: "JavaScript" }
+];
+
+// ------------------ DISPLAY FUNCTION ------------------
+function display(data) {
+    let html = "<table border='1' cellpadding='10'><tr><th>ID</th><th>Name</th><th>Course</th></tr>";
+
+    data.forEach(s => {
+        html += `<tr>
+                    <td>${s.id}</td>
+                    <td>${s.name}</td>
+                    <td>${s.course}</td>
+                 </tr>`;
+    });
+
+    html += "</table>";
+    document.getElementById("output").innerHTML = html;
+}
+
+display(students);
+
+// ------------------ CREATE ------------------
+function createStudent() {
+    let id = Number(document.getElementById("id").value);
+    let name = document.getElementById("name").value;
+    let course = document.getElementById("course").value;
+
+    students.push({ id, name, course });
+
+    alert("Added!");
+    display(students);
+}
+
+// ------------------ UPDATE ------------------
+function updateStudent() {
+    let id = Number(document.getElementById("id").value);
+    let name = document.getElementById("name").value;
+    let course = document.getElementById("course").value;
+
+    let s = students.find(stu => stu.id === id);
+
+    if (s) {
+        s.name = name;
+        s.course = course;
+        alert("Updated!");
+    } else {
+        alert("ID Not Found");
+    }
+
+    display(students);
+}
+
+// ------------------ DELETE ------------------
+function deleteStudent() {
+    let id = Number(document.getElementById("id").value);
+
+    students = students.filter(s => s.id !== id);
+
+    alert("Deleted!");
+    display(students);
+}
+
+// ------------------ SEARCH ------------------
+function searchStudents() {
+    let text = document.getElementById("search").value.toLowerCase();
+
+    let filtered = students.filter(s =>
+        s.name.toLowerCase().includes(text)
+    );
+
+    display(filtered);
+}
+
+// ------------------ FILTER ------------------
+function filterStudents() {
+    let course = document.getElementById("filterCourse").value;
+
+    if (course === "") {
+        display(students);
+        return;
+    }
+
+    let filtered = students.filter(s => s.course === course);
+
+    display(filtered);
+}
+</script>
+
+</body>
+</html>

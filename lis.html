@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Template List Example</title>
+</head>
+<body>
+   <h2>Todo List</h2>
+   <ul id="todo-list"></ul>
+
+   <!-- Template -->
+   <template id="todo-template">
+      <li>
+         <input type="checkbox">
+         <span class="task"></span>
+      </li>
+   </template>
+
+   <script>
+      const todos = ["Learn HTML", "Practice CSS", "Study JavaScript", "Build Projects"];
+      const list = document.getElementById("todo-list");
+      const template = document.getElementById("todo-template");
+
+      todos.forEach(task => {
+         let clone = template.content.cloneNode(true);
+         clone.querySelector(".task").textContent = task;
+         list.appendChild(clone);
+      });
+   </script>
+</body>
+</html>

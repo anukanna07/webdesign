@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="check()">Check Day</button>
+<p id="out"></p>
+
+<script>
+function check() {
+    let day = new Date().getDay();
+    let result;
+
+    switch (day) {
+        case 0:
+            result = "Sunday";
+            break;
+        case 1:
+            result = "Monday";
+            break;
+        case 2:
+            result = "Tuesday";
+            break;
+        case 3:
+            result = "Wednesday";
+            break;
+        case 4:
+            result = "Thursday";
+            break;
+        case 5:
+            result = "Friday";
+            break;
+        case 6:
+            result = "Saturday";
+            break;
+    }
+
+    document.getElementById("out").innerHTML = result;
+}
+</script>
+
+</body>
+</html>

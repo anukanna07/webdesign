@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My form</title>
+</head><style>
+    div{
+        border:none;
+        color: white;
+        border-radius: 8px;
+        box-shadow: none;
+    }
+</style>
+<body>
+    <form action="thanks.html" method="get">
+        FirstName*:<br><input type="text" placeholder="FirstName"><br><br>
+        <label for="password"></label>
+        Lastname*:<br><input type="password" name="password" id="password" pattern=".{5,10}"placeholder="Lastname" required title="5 to 10 characters"><br><br>
+        Email:<br> <input type="email"><br><br>
+        Phone number:<br>
+        <input type="number"><br><br>
+        Gender:
+        <input type="radio" id="m" name="gender" value="Male">
+        <label for="m">Male</label>
+        <input type="radio" id="f" name="gender" value="Female">
+        <label for="f">Female</label><br><br>
+        Your best subject:<br><br>
+        <input type="checkbox"> English
+        <input type="checkbox">Maths
+        <input type="checkbox">physics<br><br>
+        Select your choice:<br><select>
+  <option value="html">Java FSD</option>
+  <option value="css">Python FSD</option>
+  <option value="js">Digital marketing</option>
+  <option value="js">Power BI</option>
+  </select><br><br>
+  Upload Resume:<br>
+  <input type="file" id="files" name="browse"><br><br>
+  About:<br><textarea rows="10" cols="40" placeholder="Tell about yourself"></textarea><br><br>
+  <div>
+  <input type="submit"  value="Submit Form" onclick="" style="background-color:  lightgreen ">
+<input type="reset" value="reset" style="background-color: lightgreen;">
+</div>
+
+    </form>
+    
+</body>
+</html>

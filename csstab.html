@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table {
+  border-collapse: collapse;   /* remove double borders */
+  width: 60%;
+  margin: 20px 0;
+}
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background-color: lightblue;
+}
+/* Zebra striping using nth-child */
+tr:nth-child(even) {
+  background-color: #5e69b2;
+}
+tr:nth-child(odd) {
+  background-color: #4e50c4;
+  color: rgb(84, 8, 98);
+}
+</style>
+</head>
+<body>
+<h2>Student Marks Table</h2>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Subject</th>
+    <th>Marks</th>
+  </tr>
+  <tr>
+    <td>Akila</td>
+    <td>Java</td>
+    <td>85</td>
+  </tr>
+  <tr>
+    <td>Karthikeyan</td>
+    <td>Python</td>
+    <td>90</td>
+  </tr>
+  <tr>
+    <td>Divya</td>
+    <td>C++</td>
+    <td>75</td>
+  </tr>
+  <tr>
+    <td>Ravi</td>
+    <td>SQL</td>
+    <td>88</td>
+  </tr>
+</table>
+</body>
+</html>

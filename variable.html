@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+  var a = 10;
+  let b = 20;
+
+  {
+    var a = 30; // Re-declared and updated (global)
+    let b = 40; // Block-scoped (new variable)
+    document.write("Inside block: a = " + a + ", b = " + b + "<br>");
+  }
+
+  document.write("Outside block: a = " + a + ", b = " + b);
+</script>
+
+</body>
+</html>

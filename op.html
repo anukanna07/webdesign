@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Check the console for output</h3>
+
+<script>
+  let c = 10, d = 5;
+  console.log("Addition: " + (c + d));
+  console.log("Is a > b? " + (c > d));
+  console.log("a and b are equal? " + (c == d));
+  console.log("Logical AND: " + (c > 5 && d < 10));
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Operator Examples</title>
+</head>
+<body>
+
+<h2>JavaScript Operators - Separate Examples</h2>
+
+<h3>1. Arithmetic Operators</h3>
+<p id="arithmetic"></p>
+
+<h3>2. Assignment Operators</h3>
+<p id="assignment"></p>
+
+<h3>3. Comparison Operators</h3>
+<p id="comparison"></p>
+
+<h3>4. Logical Operators</h3>
+<p id="logical"></p>
+
+<h3>5. String Operator</h3>
+<p id="stringOp"></p>
+
+<script>
+  // Arithmetic Operators
+  let a = 20, b = 6;
+  let arithmeticResult = "a + b = " + (a + b) + "<br>" +
+                         "a - b = " + (a - b) + "<br>" +
+                         "a * b = " + (a * b) + "<br>" +
+                         "a / b = " + (a / b).toFixed(2) + "<br>" +
+                         "a % b = " + (a % b);
+  document.getElementById("arithmetic").innerHTML = arithmeticResult;
+
+  // Assignment Operators
+  let x = 10;
+  let assignmentResult = "x = 10<br>";
+  x += 5;
+  assignmentResult += "x += 5 ➜ " + x + "<br>";
+  x *= 2;
+  assignmentResult += "x *= 2 ➜ " + x;
+  document.getElementById("assignment").innerHTML = assignmentResult;
+
+  // Comparison Operators
+  let y = 10, z = "10";
+  let comparisonResult = "y == z ➜ " + (y == z) + "<br>" +
+                         "y === z ➜ " + (y === z) + "<br>" +
+                         "y != z ➜ " + (y != z) + "<br>" +
+                         "y !== z ➜ " + (y !== z) + "<br>" +
+                         "y > 5 ➜ " + (y > 5);
+  document.getElementById("comparison").innerHTML = comparisonResult;
+
+  // Logical Operators
+  let p = true, q = false;
+  let logicalResult = "p && q ➜ " + (p && q) + "<br>" +
+                      "p || q ➜ " + (p || q) + "<br>" +
+                      "!p ➜ " + (!p);
+  document.getElementById("logical").innerHTML = logicalResult;
+
+  // String Operator
+  let name1 = "Akila";
+  let greet = "Hello, " + name1;
+  document.getElementById("stringOp").innerHTML = greet;
+</script>
+</body>
+</html>

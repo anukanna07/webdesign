@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div p {
+  font-size: 15px;
+  font-family: "Great Vibes",cursive;
+}
+
+div:nth-of-type(3) p {
+  background: blue;
+  color: white;
+}
+
+div:nth-of-type(3) p:nth-of-type(2) {
+  border: 5px solid red;
+}
+
+div:nth-of-type(2) em {
+  color: white;
+  font-size: 30px;
+  background: green;
+}
+
+</style>
+<body><p>
+    This para is outside of div.<em>Lorem, ipsum dolor sit amet consectetur adipisicing.</em>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ullam, odio.</p>
+    <div>
+        <p>This para is inside of first div.<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque, sunt?</p>
+        <p>This para is inside of first div.<em>Lorem ipsum dolor sit amet, consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, possimus?</p>
+        <p>This para is inside of first div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+    </div>
+    <div> <p>This para is outside of 2nd div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+     <p>This para is inside of 2nd div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+         <p>This para is inside of 2nd div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+        </div>
+        <div>
+             <p>This para is inside of 3rd div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+         <p>This para is inside of 3rd div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+         <p>This para is inside of 3rd div<em>Lorem ipsum dolor sit amet consectetur adipisicing.</em>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, aliquid.</p>
+        
+        </div>
+</body>
+</html>

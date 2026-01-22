@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Template Search Example</title>
+   <style>
+      .card {
+         border: 1px solid #aaa;
+         padding: 10px;
+         margin: 5px;
+         border-radius: 5px;
+      }
+   </style>
+</head>
+<body>
+   <h2>Search Products</h2>
+   <input type="text" id="search" placeholder="Type to search...">
+   <div id="results"></div>
+
+   <!-- Template -->
+   <template id="product-template">
+      <div class="card">
+         <h3 class="title"></h3>
+         <p class="desc"></p>
+      </div>
+   </template>
+
+   <script>
+      const products = [
+         { title: "Laptop", desc: "Dell Inspiron 15" },
+         { title: "Mobile", desc: "Samsung Galaxy" },
+         { title: "Tablet", desc: "Apple iPad" },
+         { title: "Headphones", desc: "Sony WH-1000XM5" },
+         {title:"Airpodes",desc:"one plus"}
+      ];
+
+      const results = document.getElementById("results");
+      const template = document.getElementById("product-template");
+
+      function renderList(filter="") {
+         results.innerHTML = "";
+         products
+            .filter(p => p.title.toLowerCase().includes(filter.toLowerCase()))
+            .forEach(item => {
+               let clone = template.content.cloneNode(true);
+               clone.querySelector(".title").textContent = item.title;
+               clone.querySelector(".desc").textContent = item.desc;
+               results.appendChild(clone);
+            });
+      }
+
+      document.getElementById("search").addEventListener("input", (e) => {
+         renderList(e.target.value);
+      });
+
+      // Initial load
+      renderList();
+   </script>
+</body></html>

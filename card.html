@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Template Cards</title>
+   <style>
+      .container {
+         display: flex;
+         gap: 20px;
+      }
+      .card {
+         border: 1px solid #ccc;
+         padding: 15px;
+         width: 200px;
+         text-align: center;
+         border-radius: 10px;
+         font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      }
+      button {
+         margin-top: 10px;
+         padding: 8px 12px;
+         background: blue;
+         color: white;
+         border: none;
+         border-radius: 5px;
+         cursor: pointer;
+      }
+   </style>
+</head>
+<body>
+   <h2>User Profiles</h2>
+   <div class="container" id="profile-container"></div>
+
+   <!-- Template -->
+   <template id="profile-template">
+      <div class="card">
+         <h3 class="name"></h3>
+         <p class="role"></p>
+         <button>Message</button>
+      </div>
+   </template>
+
+   <script>
+      const users = [
+         { name: "Akila", role: "Developer" },
+         { name: "Karthikeyan", role: "Manager" },
+         { name: "Priya", role: "Designer" }
+      ];
+
+      const container = document.getElementById("profile-container");
+      const template = document.getElementById("profile-template");
+
+      users.forEach(user => {
+         let clone = template.content.cloneNode(true);
+         clone.querySelector(".name").textContent = user.name;
+         clone.querySelector(".role").textContent = user.role;
+         container.appendChild(clone);
+      });
+   </script>
+</body>
+</html>

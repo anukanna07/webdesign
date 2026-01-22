@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <p id="state"></p>
+
+  <script>
+    document.onreadystatechange = function() {
+      document.getElementById("state").innerText =
+        "Page Load Status: " + document.readyState;
+    };
+  </script>
+</body>
+</html>

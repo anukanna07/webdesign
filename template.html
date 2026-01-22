@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Template Image Gallery</title>
+   <style>
+      .gallery {
+         display: flex;
+         gap: 15px;
+         flex-wrap: wrap;
+      }
+      .card {
+         border: 1px solid gray;
+         padding: 10px;
+         width: 180px;
+         text-align: center;
+      }
+      .card img {
+         width: 100%;
+         height: auto;
+         border-radius: 5px;
+      }
+   </style>
+</head>
+<body>
+   <h2>My Image Gallery</h2>
+   <div class="gallery" id="gallery"></div>
+
+   <!-- Template -->
+   <template id="image-template">
+      <div class="card">
+         <img class="img" src="" alt="">
+         <p class="caption"></p>
+      </div>
+   </template>
+
+   <script>
+      const images = [
+         { src: "https://via.placeholder.com/150/0000FF", caption: "Blue Image" },
+         { src: "https://via.placeholder.com/150/FF0000", caption: "Red Image" },
+         { src: "https://via.placeholder.com/150/00FF00", caption: "Green Image" }
+      ];
+
+      const gallery = document.getElementById("gallery");
+      const template = document.getElementById("image-template");
+
+      images.forEach(pic => {
+         let clone = template.content.cloneNode(true);
+         clone.querySelector(".img").src = pic.src;
+         clone.querySelector(".caption").textContent = pic.caption;
+         gallery.appendChild(clone);
+      });
+   </script>
+</body>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Flexbox Example</title>
+  <style>
+    .container {
+      display: flex;
+      flex-direction: row;   /* row | row-reverse | column | column-reverse */
+      flex-wrap: wrap;       /* nowrap | wrap | wrap-reverse */
+      justify-content: space-around; /* flex-start | flex-end | center | space-between | space-around | space-evenly */
+      align-items: center;   /* flex-start | flex-end | center | stretch | baseline */
+      align-content: center; /* works with multiple rows */
+      height: 300px;
+      border: 2px solid black;
+      margin: 20px;
+    }
+    .item {
+      background: lightblue;
+      border: 1px solid blue;
+      padding: 20px;
+      margin: 5px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    .item1 {
+      order: 3;  /* Will appear last */
+    }
+    .item2 {
+      align-self: flex-start; /* Overrides container align-items */
+    }
+    .item3 {
+      order: 1;  /* Will appear first */
+    }
+  </style>
+</head>
+<body>
+
+  <h2>CSS Flexbox Example</h2>
+  <div class="container">
+    <div class="item item1">Box 1 (order 3)</div>
+    <div class="item item2">Box 2 (align-self start)</div>
+    <div class="item item3">Box 3 (order 1)</div>
+    <div class="item">Box 4</div>
+    <div class="item">Box 5</div>
+    <div class="item">Box 6</div>
+  </div>
+</body>
+</html>
